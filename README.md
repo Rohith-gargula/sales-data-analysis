@@ -1,5 +1,8 @@
 # Sales Data Analysis (Python)
 
+![Sales project cover](https://raw.githubusercontent.com/Rohith-gargula/Rohith-gargula/main/gallery/Sales-cover.svg)
+
+
 An end-to-end sales analytics project that goes beyond basic charting:
 data cleaning, KPI reporting, seasonality analysis, and customer
 segmentation using RFM (Recency, Frequency, Monetary) analysis — the
@@ -30,19 +33,34 @@ high-value customers.
 <details>
 <summary>View Monthly revenue trend</summary>
 
+<details>
+<summary>Monthly revenue trend</summary>
+
 ![Monthly revenue trend](visuals/monthly_revenue_trend.png)
+
+</details>
 
 </details>
 <details>
 <summary>View Category and region breakdown</summary>
 
+<details>
+<summary>Category and region breakdown</summary>
+
 ![Category and region breakdown](visuals/category_region_breakdown.png)
+
+</details>
 
 </details>
 <details>
 <summary>View RFM customer segments</summary>
 
+<details>
+<summary>RFM customer segments</summary>
+
 ![RFM customer segments](visuals/rfm_customer_segments.png)
+
+</details>
 
 </details>
   
